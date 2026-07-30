@@ -2,7 +2,7 @@
 
 > 🚧 **Project Status:** **In Progress**
 >
-> This project is currently under active development as part of a **Software Engineering Semester Project**. New features and documentation are being added continuously.
+> This project is currently under active development as part of a **Software Engineering Project**. New features and documentation are being added continuously.
 
 A web-based application that helps college and university students create, discover, and join study sessions. StudySphere supports both physical and virtual study sessions, making collaboration easier for students studying on campus or remotely.
 
